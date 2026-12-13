@@ -13,7 +13,7 @@ concurrency:
 jobs:
   test-and-build:
     name: Build, Test & Verify Icons
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - name: Checkout Code
         uses: actions/checkout@v7
